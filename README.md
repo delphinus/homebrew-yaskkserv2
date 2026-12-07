@@ -34,6 +34,7 @@ brew install yaskkserv2
 | Formula のバージョン | `0.1.7_3` | Homebrew が入れる yaskkserv2 本体のバージョン | `yaskkserv2.rb` の `version` と `revision`、`brew info yaskkserv2` |
 
 - tap のバージョンは [Semantic Versioning](https://semver.org/lang/ja/) に従います。
+- tap のバージョンは [release-please](https://github.com/googleapis/release-please) が決めます。main に入った [Conventional Commits](https://www.conventionalcommits.org/ja/) のコミットから、次のバージョンと `CHANGELOG.md` を書いたリリース PR が開いたままになり、それをマージするとタグと Release ができます。`version.txt` も tap のバージョンです (Formula のバージョンではありません)。
 - 上流 yaskkserv2 の最後のリリースは 0.1.7 (2023 年 9 月) です。Formula は上流 master の特定のコミットに固定し、`version` は上流の `Cargo.toml` に合わせて `0.1.7` のままにしています。
 - 固定するコミットを進めたり、`service` ブロックを変えたりしたときは、`revision` を 1 つ上げます。`version` が変わらないので、`revision` を上げないと `brew upgrade` が変更を検知しません。`brew info` では `0.1.7_3` のように `_<revision>` 付きで表示されます。
 
